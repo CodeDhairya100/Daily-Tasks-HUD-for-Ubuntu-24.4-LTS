@@ -1,0 +1,8 @@
+{
+  "uuid": "ubuntu-hud@codedhairya100",
+  "name": "Ubuntu HUD",
+  "description": "Always-visible task widget and watermark overlay, driven by the Ubuntu HUD daemon (org.ubuntuhud.Daemon).",
+  "shell-version": ["46", "47", "48"],
+  "settings-schema": "org.gnome.shell.extensions.ubuntu-hud",
+  "version": 1
+}

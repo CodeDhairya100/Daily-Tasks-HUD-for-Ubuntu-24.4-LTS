@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ubuntu-hud" path="/org/gnome/shell/extensions/ubuntu-hud/">
+    <key name="toggle-widget" type="as">
+      <default><![CDATA[['<Super><Shift>h']]]></default>
+      <summary>Show or hide the floating widget</summary>
+    </key>
+    <key name="quick-add" type="as">
+      <default><![CDATA[['<Super><Shift>t']]]></default>
+      <summary>Open the quick-add task dialog</summary>
+    </key>
+    <key name="toggle-overlay" type="as">
+      <default><![CDATA[['<Super><Shift>o']]]></default>
+      <summary>Show or hide the watermark overlay</summary>
+    </key>
+  </schema>
+</schemalist>

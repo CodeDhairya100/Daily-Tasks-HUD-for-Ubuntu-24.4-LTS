@@ -1,0 +1,158 @@
+/* Ubuntu HUD — dark by default, light variant via .hud-light. Sizes use em so the
+   user-configurable font size scales everything. */
+
+.hud-widget {
+    background-color: rgba(22, 22, 26, 0.90);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.48);
+    padding: 16px 18px 14px 18px;
+    color: #f2f2f4;
+}
+.hud-widget.hud-light { color: #202024; border-color: rgba(0, 0, 0, 0.12); }
+.hud-widget.hud-complete { border-color: rgba(52, 211, 153, 0.55); }
+
+.hud-time { font-size: 1.9em; font-weight: 300; }
+.hud-date { font-size: 0.85em; color: #9a9aa5; }
+.hud-grip { color: #6e6e78; font-size: 1.1em; padding: 4px 4px; }
+.hud-icon-btn { padding: 5px 7px; border-radius: 8px; color: #9a9aa5; }
+.hud-icon-btn:hover { background-color: rgba(255, 255, 255, 0.10); color: #f2f2f4; }
+
+.hud-progress-track {
+    height: 5px; border-radius: 3px; margin: 12px 0 8px 0;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+.hud-progress-fill { height: 5px; border-radius: 3px; background-color: #e95420; }
+.hud-complete .hud-progress-fill { background-color: #34d399; }
+
+.hud-stats { font-size: 0.88em; color: #9a9aa5; margin-bottom: 4px; }
+.hud-next { font-size: 0.95em; margin-top: 8px; }
+.hud-next-label { color: #e95420; font-weight: bold; font-size: 0.78em; letter-spacing: 1px; }
+.hud-offline { color: #9a9aa5; font-size: 0.9em; margin-top: 8px; }
+
+/* ---- leftover tasks banner ---- */
+.hud-stale-box {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background-color: rgba(233, 84, 32, 0.12);
+    border: 1px solid rgba(233, 84, 32, 0.35);
+}
+.hud-stale-title {
+    font-size: 0.72em;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    color: #f59e0b;
+}
+.hud-stale-close {
+    padding: 3px 5px;
+    border-radius: 6px;
+    color: #9a9aa5;
+}
+.hud-stale-close:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #f2f2f4;
+}
+.hud-stale-item {
+    font-size: 0.84em;
+    color: #e4e4ea;
+}
+.hud-stale-btn {
+    padding: 4px 10px;
+    border-radius: 7px;
+    font-size: 0.78em;
+    background-color: rgba(233, 84, 32, 0.24);
+    color: #ff8c66;
+}
+.hud-stale-btn:hover { background-color: rgba(233, 84, 32, 0.40); color: #ffffff; }
+.hud-stale-btn-muted {
+    padding: 4px 10px;
+    border-radius: 7px;
+    font-size: 0.78em;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #b4b4bf;
+}
+.hud-stale-btn-muted:hover { background-color: rgba(255, 255, 255, 0.16); color: #f2f2f4; }
+
+.hud-done-box { margin-top: 10px; padding: 8px 10px; border-radius: 10px;
+                background-color: rgba(52, 211, 153, 0.08); }
+.hud-done-title { color: #34d399; font-weight: bold; letter-spacing: 1px; font-size: 0.92em; }
+.hud-done-sub { color: #34d399; font-size: 0.78em; letter-spacing: 1px; }
+.hud-done-msg { color: #c9c9d1; font-size: 0.84em; margin-top: 2px; }
+
+/* ---- task list & rows ---- */
+.hud-scroll { margin-top: 10px; }
+.hud-list { spacing: 5px; padding-right: 4px; }
+.hud-row { padding: 7px 8px; border-radius: 9px; spacing: 8px; }
+.hud-row:hover { background-color: rgba(255, 255, 255, 0.07); }
+.hud-row-sub { padding-left: 28px; }
+.hud-row-main { padding: 0; border-radius: 6px; }
+.hud-row-actions { spacing: 4px; }
+.hud-row-btn {
+    padding: 4px 5px;
+    border-radius: 6px;
+    color: #7c7c88;
+}
+.hud-row-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #f2f2f4;
+}
+.hud-row-del:hover {
+    background-color: rgba(229, 100, 106, 0.22);
+    color: #e5646a;
+}
+
+.hud-check { font-size: 1.15em; min-width: 18px; }
+.hud-title { font-size: 0.94em; }
+.hud-meta { font-size: 0.75em; color: #9a9aa5; }
+.hud-done { color: #6e6e78; text-decoration: line-through; }
+.hud-overdue { color: #e5646a; }
+.hud-group {
+    font-size: 0.72em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #6e6e78;
+    margin: 12px 0 4px 4px;
+}
+
+.hud-dot { width: 7px; height: 7px; border-radius: 4px; margin-left: 4px; background-color: #8a93a6; }
+.prio-critical { color: #e5646a; } .hud-dot.prio-critical { background-color: #e5646a; }
+.prio-high     { color: #e95420; } .hud-dot.prio-high     { background-color: #e95420; }
+.prio-medium   { color: #f5b942; } .hud-dot.prio-medium   { background-color: #f5b942; }
+.prio-low      { color: #8a93a6; } .hud-dot.prio-low      { background-color: #8a93a6; }
+
+.hud-footer {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    spacing: 10px;
+}
+.hud-add-btn { padding: 6px 12px; border-radius: 10px; font-size: 0.88em;
+               background-color: rgba(233, 84, 32, 0.18); color: #e95420; }
+.hud-add-btn:hover { background-color: rgba(233, 84, 32, 0.34); color: #ffffff; }
+.hud-credit { font-size: 0.7em; letter-spacing: 1px; color: #6e6e78; margin-top: 10px; }
+.hud-resize { width: 12px; height: 12px; border-radius: 3px;
+              border-right: 2px solid rgba(255, 255, 255, 0.35);
+              border-bottom: 2px solid rgba(255, 255, 255, 0.35); }
+
+/* ---- watermark overlay ---- */
+.hud-overlay {
+    padding: 12px 16px;
+    border-radius: 12px;
+    color: #f2f2f4;
+    background-color: rgba(12, 12, 15, 0.68);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.hud-overlay.hud-light { color: #202024; background-color: rgba(255, 255, 255, 0.70); }
+.hud-ov-head { font-size: 0.74em; letter-spacing: 1.8px; font-weight: bold; color: #e95420; }
+.hud-overlay.hud-complete .hud-ov-head { color: #34d399; }
+.hud-ov-row { padding: 3px 6px; border-radius: 6px; }
+.hud-ov-row:hover { background-color: rgba(255, 255, 255, 0.10); }
+.hud-ov-more { font-size: 0.8em; color: #9a9aa5; padding-left: 6px; }
+
+/* ---- quick add / edit dialog ---- */
+.hud-quick-dialog { min-width: 460px; }
+.hud-quick-title { font-weight: bold; font-size: 1.1em; }
+.hud-quick-entry { padding: 9px 12px; border-radius: 10px; min-width: 420px; }
+.hud-quick-hint { font-size: 0.8em; color: #9a9aa5; }
+.hud-quick-error { font-size: 0.85em; color: #e5646a; }
